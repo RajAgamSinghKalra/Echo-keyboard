@@ -1,0 +1,50 @@
+# Local configuration and secrets
+config.local.bat
+.env
+.env.*
+!.env.example
+local.properties
+keystore.properties
+*.jks
+*.keystore
+
+# RunAnywhere SDK binaries and downloaded models are external
+app/app/libs/*.aar
+models/
+*.gguf
+*.onnx
+*.ort
+*.safetensors
+
+# Native/runtime artifacts
+*.bin
+*.dll
+*.so
+*.dylib
+*.exe
+
+# Android / Gradle output
+.gradle/
+**/build/
+*.apk
+*.aab
+
+# Runtime output and private captures
+captures/
+*.log
+*.err
+*.pid
+*.tmp
+*.wav
+
+# Removed desktop-inference experiments must not return as local leftovers
+/brain/
+/experiments/
+
+# IDE and operating-system files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+desktop.ini

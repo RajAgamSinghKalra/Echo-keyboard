@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EchoKey</string>
+    <string name="accessibility_label">EchoKey — read and scroll chat locally</string>
+    <string name="accessibility_description">When you tap Reply, EchoKey captures the visible chat and optionally scrolls for context. The content is processed locally on this Android device and is not sent to a PC or cloud service.</string>
+</resources>
